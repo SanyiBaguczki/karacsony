@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>Téli ünnepek</title>
+</head>
+<body>
+    <div id="fooldal">
+        <h1>Téli ünnepek</h1>
+        <p>Válassz egy ünnepet!</p>
+        <button onclick="mikulas()">Mikulás</button>
+        <button onclick="karacsony()">Karácsony</button>
+    </div>
+
+    <div id="mikulasOldal" hidden>
+        <h1>Mikulás</h1>
+        <p>December 6-án a gyerekek kitisztítják a csizmájukat.</p>
+        <p>A Mikulás édességet és apró ajándékot hoz nekik.</p>
+        <button onclick="vissza()">Vissza a főoldalra</button>
+    </div>
+
+    <div id="karacsonyOldal" hidden>
+        <h1>Karácsony</h1>
+        <p>Karácsonykor a családok együtt ünnepelnek.</p>
+        <p>Békés, boldog karácsonyt kívánok!</p>
+        <button onclick="vissza()">Vissza a főoldalra</button>
+    </div>
+
+    <script>
+        function mikulas() {
+            document.getElementById("fooldal").hidden = true;
+            document.getElementById("mikulasOldal").hidden = false;
+        }
+
+        function karacsony() {
+            document.getElementById("fooldal").hidden = true;
+            document.getElementById("karacsonyOldal").hidden = false;
+        }
+
+        function vissza() {
+            document.getElementById("mikulasOldal").hidden = true;
+            document.getElementById("karacsonyOldal").hidden = true;
+            document.getElementById("fooldal").hidden = false;
+        }
+    </script>
+</body>
+</html>
